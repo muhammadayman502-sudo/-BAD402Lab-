@@ -1,7 +1,7 @@
 def is_safe(board, row, col): 
     for i in range(row): 
         if board[i][col] == 1: 
-            return False 
+            return False
      
     i, j = row, col 
     while i >= 0 and j >= 0: 
@@ -67,3 +67,4 @@ def solve_8queens():
 
 
 solve_8queens()
+print("this is the solution")
