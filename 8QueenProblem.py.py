@@ -67,4 +67,3 @@ def solve_8queens():
 
 
 solve_8queens()
-print("this is the solution")
